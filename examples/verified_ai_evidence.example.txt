@@ -1,0 +1,6 @@
+# Fictional example. Replace every line with your own verified facts before use.
+[EDUCATION] Currently enrolled in a master degree in electrical engineering.
+[ACADEMIC] Coursework in photovoltaic energy systems.
+[PROJECT] Modelled a solar power system in Python for a university project.
+[SKILL] Python programming for engineering data analysis.
+[LANGUAGE] English at CEFR B2 level.
