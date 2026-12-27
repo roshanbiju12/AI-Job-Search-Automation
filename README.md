@@ -136,3 +136,48 @@ The production hybrid path reserves up to 14 cloud attempts per rolling 24-hour 
 - `.gitignore` and targeted source inspection reduce accidental disclosure but cannot guarantee the absence of all private content. Review staged files before publishing. Do not publish scraped datasets, email bodies, private reports or candidate evidence. Use sources in accordance with their terms and applicable requirements.
 
 This repository is a portfolio prototype. No open-source license is selected in this package; the repository owner should choose one before distributing it under open-source terms.
+
+
+---
+
+## Project Demonstration
+
+The following screenshots showcase the offline demonstration
+using fictional candidate information, synthetic vacancies,
+and simulated AI analysis. No live AI requests were made.
+
+### 1. Interactive Job Search Dashboard
+
+A centralized interface for reviewing ranked opportunities,
+technical fit scores, analysis progress, qualification evidence,
+and application status.
+
+![Job Search Dashboard](docs/screenshots/job-search-dashboard-demo.png)
+
+### 2. Automated Excel Reporting
+
+Automatically generated reports summarizing shortlisted
+vacancies, analysis progress, provisional technical fit,
+and processing status.
+
+![Excel Dashboard](docs/screenshots/excel-dashboard-demo.png)
+
+### 3. Evidence-Based Requirement Matching
+
+Individual employer requirements are compared against reviewed
+candidate evidence, distinguishing matched and unsupported
+qualifications.
+
+![Job Requirements](docs/screenshots/job-requirements-demo.png)
+
+### 4. Application Tracking
+
+A structured application tracker with vacancy links,
+application status, submission dates, follow-up dates,
+and personal notes.
+
+![Application Tracker](docs/screenshots/application-tracker-demo.png)
+
+> All displayed results are synthetic demonstration data.
+> Technical fit scores are provisional and do not represent
+> hiring probability or confirmed eligibility.
